@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+page-blocks,ESDA,1.843087999994168
+page-blocks,ESDA-noRF,1.3690465000108816
+page-blocks,ESDA-noSubgroups,0.5952939999988303
+page-blocks,ESDA-Euclidean,2.782482100010384
+page-blocks,Centroid-Euclidean,0.0009485000045970082
+page-blocks,Centroid-Mahalanobis,0.0025412999966647476
+page-blocks,SOUP,6.0399994254112244e-05
+page-blocks,kNN-overlap,0.21881269998266362
+page-blocks,F1-overlap,0.008868399978382513
+page-blocks,N3,0.35004659998230636
+page-blocks,R-value,0.6187322000041604
+page-blocks,N1,34.35492380001233
+page-blocks,targets(5 clf x 10 folds),46.14166339999065

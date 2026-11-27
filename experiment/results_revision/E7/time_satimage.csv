@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+satimage,ESDA,2.5419997999852058
+satimage,ESDA-noRF,1.9602746999880765
+satimage,ESDA-noSubgroups,0.6039827000058722
+satimage,ESDA-Euclidean,2.381841299997177
+satimage,Centroid-Euclidean,0.0016592000029049814
+satimage,Centroid-Mahalanobis,0.006680399994365871
+satimage,SOUP,6.770002073608339e-05
+satimage,kNN-overlap,0.0793077000125777
+satimage,F1-overlap,0.016562600008910522
+satimage,N3,0.30838479998055845
+satimage,R-value,0.42686089998460375
+satimage,N1,13.69648210000014
+satimage,targets(5 clf x 10 folds),71.16501840000274

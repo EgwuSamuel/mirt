@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+hayes-roth,ESDA,0.8157004999811761
+hayes-roth,ESDA-noRF,0.3884261999919545
+hayes-roth,ESDA-noSubgroups,0.42834419998689555
+hayes-roth,ESDA-Euclidean,0.829103900003247
+hayes-roth,Centroid-Euclidean,0.000391399982618168
+hayes-roth,Centroid-Mahalanobis,0.000818000000435859
+hayes-roth,SOUP,4.300000728107989e-05
+hayes-roth,kNN-overlap,0.00437370000872761
+hayes-roth,F1-overlap,0.0009089999948628247
+hayes-roth,N3,0.00978749999194406
+hayes-roth,R-value,0.007592900015879422
+hayes-roth,N1,0.010656200000084937
+hayes-roth,targets(5 clf x 10 folds),4.822761899995385

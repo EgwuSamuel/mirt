@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+balance-scale,ESDA,0.9624125999980606
+balance-scale,ESDA-noRF,0.5381969999871217
+balance-scale,ESDA-noSubgroups,0.4730361999827437
+balance-scale,ESDA-Euclidean,0.9795503999921493
+balance-scale,Centroid-Euclidean,0.0004231999919284135
+balance-scale,Centroid-Mahalanobis,0.0010005000222008675
+balance-scale,SOUP,4.369998350739479e-05
+balance-scale,kNN-overlap,0.00873099997988902
+balance-scale,F1-overlap,0.00189049998880364
+balance-scale,N3,0.018365099997026846
+balance-scale,R-value,0.01725899998564273
+balance-scale,N1,0.13678840000648052
+balance-scale,targets(5 clf x 10 folds),7.878317900002003

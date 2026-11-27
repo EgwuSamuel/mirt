@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+new-thyroid,ESDA,1.0157686000165995
+new-thyroid,ESDA-noRF,0.5609164000197779
+new-thyroid,ESDA-noSubgroups,0.46781459997873753
+new-thyroid,ESDA-Euclidean,0.87478579999879
+new-thyroid,Centroid-Euclidean,0.00032449999707750976
+new-thyroid,Centroid-Mahalanobis,0.0008607000054325908
+new-thyroid,SOUP,4.220000118948519e-05
+new-thyroid,kNN-overlap,0.004570199991576374
+new-thyroid,F1-overlap,0.0009193000150844455
+new-thyroid,N3,0.0092304999998305
+new-thyroid,R-value,0.009449300006963313
+new-thyroid,N1,0.023330299998633564
+new-thyroid,targets(5 clf x 10 folds),5.366187399980845

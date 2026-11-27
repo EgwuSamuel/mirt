@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+hypothyroid,ESDA,2.1213672000158112
+hypothyroid,ESDA-noRF,1.3543584999861196
+hypothyroid,ESDA-noSubgroups,0.5227770000055898
+hypothyroid,ESDA-Euclidean,1.9539265999919735
+hypothyroid,Centroid-Euclidean,0.002478600014001131
+hypothyroid,Centroid-Mahalanobis,0.014426200010348111
+hypothyroid,SOUP,7.000000914558768e-05
+hypothyroid,kNN-overlap,0.07623269999749027
+hypothyroid,F1-overlap,0.01091059998725541
+hypothyroid,N3,0.17525349999777973
+hypothyroid,R-value,0.2731076000200119
+hypothyroid,N1,18.071590799983824
+hypothyroid,targets(5 clf x 10 folds),22.25731220000307

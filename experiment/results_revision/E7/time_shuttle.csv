@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+shuttle,ESDA,2.184388499998022
+shuttle,ESDA-noRF,1.7445512999838684
+shuttle,ESDA-noSubgroups,0.5021006999886595
+shuttle,ESDA-Euclidean,1.7353703000117093
+shuttle,Centroid-Euclidean,0.0014999000122770667
+shuttle,Centroid-Mahalanobis,0.003038900002138689
+shuttle,SOUP,0.00011739999172277749
+shuttle,kNN-overlap,0.3250115000118967
+shuttle,F1-overlap,0.010689099988667294
+shuttle,N3,0.6329898000112735
+shuttle,R-value,1.0160388999793213
+shuttle,N1,33.63579319999553
+shuttle,targets(5 clf x 10 folds),23.130205399997067

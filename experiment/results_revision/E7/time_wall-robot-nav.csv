@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+wall-robot-nav,ESDA,1.604816100007156
+wall-robot-nav,ESDA-noRF,0.9497172999836039
+wall-robot-nav,ESDA-noSubgroups,0.5217462999862619
+wall-robot-nav,ESDA-Euclidean,1.5639056999934837
+wall-robot-nav,Centroid-Euclidean,0.0010614999919198453
+wall-robot-nav,Centroid-Mahalanobis,0.003481599997030571
+wall-robot-nav,SOUP,5.959998816251755e-05
+wall-robot-nav,kNN-overlap,0.07972049998352304
+wall-robot-nav,F1-overlap,0.006713699985994026
+wall-robot-nav,N3,0.1927154999866616
+wall-robot-nav,R-value,0.20505160000175238
+wall-robot-nav,N1,12.962866300018504
+wall-robot-nav,targets(5 clf x 10 folds),65.93163000000641

@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+yeast,ESDA,2.0516360999899916
+yeast,ESDA-noRF,1.2946178000129294
+yeast,ESDA-noSubgroups,0.4922667999926489
+yeast,ESDA-Euclidean,1.7150136999844108
+yeast,Centroid-Euclidean,0.0008898999949451536
+yeast,Centroid-Mahalanobis,0.001995400001760572
+yeast,SOUP,5.940001574344933e-05
+yeast,kNN-overlap,0.08402660000137985
+yeast,F1-overlap,0.01491830000304617
+yeast,N3,0.253466300026048
+yeast,R-value,0.2892146999947727
+yeast,N1,2.256477699993411
+yeast,targets(5 clf x 10 folds),29.266165700013516

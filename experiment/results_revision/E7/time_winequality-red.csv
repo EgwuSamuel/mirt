@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+winequality-red,ESDA,1.2865912000124808
+winequality-red,ESDA-noRF,0.6809629000199493
+winequality-red,ESDA-noSubgroups,0.5301203000126407
+winequality-red,ESDA-Euclidean,1.5102116000198293
+winequality-red,Centroid-Euclidean,0.0006892000092193484
+winequality-red,Centroid-Mahalanobis,0.001961500005563721
+winequality-red,SOUP,5.269999383017421e-05
+winequality-red,kNN-overlap,0.10618470000918023
+winequality-red,F1-overlap,0.005766499991295859
+winequality-red,N3,0.18775419998564757
+winequality-red,R-value,0.291413900005864
+winequality-red,N1,2.278376699978253
+winequality-red,targets(5 clf x 10 folds),27.766237599978922

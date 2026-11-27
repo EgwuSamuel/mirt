@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+cleveland,ESDA,0.9008530999999493
+cleveland,ESDA-noRF,0.5055226999975275
+cleveland,ESDA-noSubgroups,0.4170518000028096
+cleveland,ESDA-Euclidean,1.0011890000023413
+cleveland,Centroid-Euclidean,0.0005016000068280846
+cleveland,Centroid-Mahalanobis,0.0015415000088978559
+cleveland,SOUP,4.6200002543628216e-05
+cleveland,kNN-overlap,0.013736199995037168
+cleveland,F1-overlap,0.003042199998162687
+cleveland,N3,0.0813604999857489
+cleveland,R-value,0.08774319998337887
+cleveland,N1,0.08505670001613908
+cleveland,targets(5 clf x 10 folds),8.837323299987474

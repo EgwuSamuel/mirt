@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+cardiotocography,ESDA,2.0609370000020135
+cardiotocography,ESDA-noRF,1.6481525000126567
+cardiotocography,ESDA-noSubgroups,0.5053055000025779
+cardiotocography,ESDA-Euclidean,2.1453818999871146
+cardiotocography,Centroid-Euclidean,0.00112599998828955
+cardiotocography,Centroid-Mahalanobis,0.0033063000009860843
+cardiotocography,SOUP,5.3800002206116915e-05
+cardiotocography,kNN-overlap,0.0326587000163272
+cardiotocography,F1-overlap,0.020317000016802922
+cardiotocography,N3,0.5440656999999192
+cardiotocography,R-value,0.6757934000052046
+cardiotocography,N1,4.064592499984428
+cardiotocography,targets(5 clf x 10 folds),57.56613679998554

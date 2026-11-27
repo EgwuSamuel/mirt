@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+thyroid-allbp,ESDA,1.935918600007426
+thyroid-allbp,ESDA-noRF,1.04022170000826
+thyroid-allbp,ESDA-noSubgroups,0.5304475000011735
+thyroid-allbp,ESDA-Euclidean,1.6811881999892648
+thyroid-allbp,Centroid-Euclidean,0.0013729000056628138
+thyroid-allbp,Centroid-Mahalanobis,0.004951300012180582
+thyroid-allbp,SOUP,5.7600002037361264e-05
+thyroid-allbp,kNN-overlap,0.06320989999221638
+thyroid-allbp,F1-overlap,0.008586300013121217
+thyroid-allbp,N3,0.24879819998750463
+thyroid-allbp,R-value,0.26799779999419115
+thyroid-allbp,N1,10.577371399995172
+thyroid-allbp,targets(5 clf x 10 folds),37.480934699997306

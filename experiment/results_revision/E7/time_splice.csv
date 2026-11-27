@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+splice,ESDA,2.06431899999734
+splice,ESDA-noRF,2.0513366000086535
+splice,ESDA-noSubgroups,0.6743283999967389
+splice,ESDA-Euclidean,1.6268828999891412
+splice,Centroid-Euclidean,0.005112099985126406
+splice,Centroid-Mahalanobis,0.07382739998865873
+splice,SOUP,7.469998672604561e-05
+splice,kNN-overlap,0.15481410000938922
+splice,F1-overlap,0.0338814000133425
+splice,N3,0.22937350001302548
+splice,R-value,0.24862729999586008
+splice,N1,12.655677500006277
+splice,targets(5 clf x 10 folds),49.32783399999607

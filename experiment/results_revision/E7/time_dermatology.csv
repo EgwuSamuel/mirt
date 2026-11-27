@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+dermatology,ESDA,1.6089571999909822
+dermatology,ESDA-noRF,1.3001158999977633
+dermatology,ESDA-noSubgroups,0.5653802000160795
+dermatology,ESDA-Euclidean,1.146076400007587
+dermatology,Centroid-Euclidean,0.0007124000112526119
+dermatology,Centroid-Mahalanobis,0.011207200004719198
+dermatology,SOUP,6.649998249486089e-05
+dermatology,kNN-overlap,0.013430599996354431
+dermatology,F1-overlap,0.007391899998765439
+dermatology,N3,0.10084939998341724
+dermatology,R-value,0.11007039999822155
+dermatology,N1,0.11256320000393316
+dermatology,targets(5 clf x 10 folds),11.160503999999491

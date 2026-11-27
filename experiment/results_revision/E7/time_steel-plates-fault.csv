@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+steel-plates-fault,ESDA,1.894924299995182
+steel-plates-fault,ESDA-noRF,1.3608813000028022
+steel-plates-fault,ESDA-noSubgroups,0.5444158000173047
+steel-plates-fault,ESDA-Euclidean,1.7286533000005875
+steel-plates-fault,Centroid-Euclidean,0.0008240999886766076
+steel-plates-fault,Centroid-Mahalanobis,0.0030805999995209277
+steel-plates-fault,SOUP,4.6600005589425564e-05
+steel-plates-fault,kNN-overlap,0.028292000002693385
+steel-plates-fault,F1-overlap,0.013020899990806356
+steel-plates-fault,N3,0.3755566999898292
+steel-plates-fault,R-value,0.4123024999862537
+steel-plates-fault,N1,3.3569268000137527
+steel-plates-fault,targets(5 clf x 10 folds),75.51544270000886

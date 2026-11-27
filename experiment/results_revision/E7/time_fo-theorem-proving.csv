@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+fo-theorem-proving,ESDA,2.503281399986008
+fo-theorem-proving,ESDA-noRF,1.4033498000062536
+fo-theorem-proving,ESDA-noSubgroups,0.783955299993977
+fo-theorem-proving,ESDA-Euclidean,2.0380813000083435
+fo-theorem-proving,Centroid-Euclidean,0.0016622999974060804
+fo-theorem-proving,Centroid-Mahalanobis,0.0075557999953161925
+fo-theorem-proving,SOUP,6.0999998822808266e-05
+fo-theorem-proving,kNN-overlap,0.0995394000201486
+fo-theorem-proving,F1-overlap,0.016807800013339147
+fo-theorem-proving,N3,0.48996060001081787
+fo-theorem-proving,R-value,0.6560211000032723
+fo-theorem-proving,N1,16.841458200011402
+fo-theorem-proving,targets(5 clf x 10 folds),161.64263589997427

@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+abalone,ESDA,1.570783900009701
+abalone,ESDA-noRF,0.8430781000060961
+abalone,ESDA-noSubgroups,0.5397788999835029
+abalone,ESDA-Euclidean,1.363317500014091
+abalone,Centroid-Euclidean,0.0013688000035472214
+abalone,Centroid-Mahalanobis,0.002865000016754493
+abalone,SOUP,6.72000169288367e-05
+abalone,kNN-overlap,0.13669169999775477
+abalone,F1-overlap,0.003566100000170991
+abalone,N3,0.163429600012023
+abalone,R-value,0.23325239997939207
+abalone,N1,12.094595800008392
+abalone,targets(5 clf x 10 folds),34.35254610000993

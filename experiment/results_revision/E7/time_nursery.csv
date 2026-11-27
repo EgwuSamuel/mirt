@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+nursery,ESDA,1.9523145999992266
+nursery,ESDA-noRF,1.173347800009651
+nursery,ESDA-noSubgroups,0.5543508999980986
+nursery,ESDA-Euclidean,1.5364662999927532
+nursery,Centroid-Euclidean,0.0014287999947555363
+nursery,Centroid-Mahalanobis,0.004237499990267679
+nursery,SOUP,5.830000736750662e-05
+nursery,kNN-overlap,0.14752210001461208
+nursery,F1-overlap,0.022878300020238385
+nursery,N3,0.3074344999913592
+nursery,R-value,0.22173960000509396
+nursery,N1,12.308999600005336
+nursery,targets(5 clf x 10 folds),42.7510392999975

@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+anneal,ESDA,1.1434416999982204
+anneal,ESDA-noRF,0.6205256000102963
+anneal,ESDA-noSubgroups,0.48623440001392737
+anneal,ESDA-Euclidean,1.0840043000061996
+anneal,Centroid-Euclidean,0.0005443000118248165
+anneal,Centroid-Mahalanobis,0.005670499987900257
+anneal,SOUP,4.8999994760379195e-05
+anneal,kNN-overlap,0.024358800001209602
+anneal,F1-overlap,0.0036663000064436346
+anneal,N3,0.07830689998809248
+anneal,R-value,0.10190690000308678
+anneal,N1,0.7987043999892194
+anneal,targets(5 clf x 10 folds),11.46289439999964

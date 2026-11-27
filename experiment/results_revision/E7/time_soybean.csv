@@ -1,0 +1,14 @@
+dataset,estimator,seconds
+soybean,ESDA,2.442028699995717
+soybean,ESDA-noRF,2.052845400001388
+soybean,ESDA-noSubgroups,0.5696588999999221
+soybean,ESDA-Euclidean,1.863436499988893
+soybean,Centroid-Euclidean,0.0011088000028394163
+soybean,Centroid-Mahalanobis,0.013505700015230104
+soybean,SOUP,5.810000584460795e-05
+soybean,kNN-overlap,0.027750000008381903
+soybean,F1-overlap,0.050260999996680766
+soybean,N3,1.05149139999412
+soybean,R-value,1.0714490999816917
+soybean,N1,0.5411549000127707
+soybean,targets(5 clf x 10 folds),31.70557390002068
